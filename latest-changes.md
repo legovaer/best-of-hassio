@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/georgezhao2010/midea_ac_lan">Midea AC LAN</a></b> (🥇22 ·  ⭐ 890 · 📈) - Auto-configure and then control your Midea M-Smart devices (Air.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/Tasshack/dreame-vacuum">Dreame Vacuum</a></b> (🥇20 ·  ⭐ 450 · 📈) - Home Assistant integration for Dreame Gen2 Lidar robot vacuums.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/madmicio/LG-WebOS-Remote-Control">LG WebOS Remote Control</a></b> (🥇20 ·  ⭐ 340 · 📈) - Remote Control for LG TV WebOS. <code>❗Unlicensed</code>
-- <b><a href="https://github.com/wills106/homeassistant-solax-modbus">SolaX Inverter Modbus</a></b> (🥇20 ·  ⭐ 200 · 📈) - SolaX Power Modbus custom_component for Home.. <code>❗Unlicensed</code>
-- <b><a href="https://github.com/Ludy87/ecotrend-ista">ecotrend_ista</a></b> (🥈15 ·  ⭐ 29 · 📈) - ecotrend-ista Home Assistant Integration. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/dermotduffy/frigate-hass-card">Frigate Card</a></b> (🥇23 ·  ⭐ 440 · 📈) - A Lovelace card for Frigate in Home Assistant. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/leikoilja/ha-google-home">Google Home</a></b> (🥇19 ·  ⭐ 400 · 📈) - Home Assistant Google Home custom component. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/basnijholt/lovelace-ios-themes">iOS Themes - Dark Mode and Light Mode</a></b> (🥇16 ·  ⭐ 550 · 📈) - :red heartmobile phonehouserobot: Themes inspired by.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/KoljaWindeler/ytube_music_player">ytube_music_player</a></b> (🥈16 ·  ⭐ 300 · 📈) - YouTube music player for homeassistant. <code>❗Unlicensed</code>
+- <b><a href="https://github.com/danimart1991/pvpc-hourly-pricing-card">PVPC Hourly Pricing Card</a></b> (🥈15 ·  ⭐ 75 · 📈) - Home Assistant Lovelace custom card to use with Spain.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/xaviml/controllerx">:video game: ControllerX</a></b> (🥇20 ·  ⭐ 300 · 💤) - Create controller-based automations with ease to.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/erikkastelec/hass-WEM-Portal">Weishaupt WEM Portal</a></b> (🥈11 ·  ⭐ 39 · 📉) - Custom component for retrieving sensor information.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/bieniu/ha-zadnego-ale">Żadnego Ale</a></b> (🥉10 ·  ⭐ 15 · 💤) - adnego Ale allergen concentration custom integration. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="{}">open_route_service</a></b> (📉) - Custom Component for Homeassistant Providing Travel Time.. <code>❗Unlicensed</code>
-- <b><a href="{}">Clever</a></b> (📉) - Home Assistant integration for Clever chargepoint availability status. <code>❗Unlicensed</code>
+- <b><a href="https://github.com/madmicio/LG-WebOS-Remote-Control">LG WebOS Remote Control</a></b> (🥈17 ·  ⭐ 370 · 📉) - Remote Control for LG TV WebOS. <code>❗Unlicensed</code>
+- <b><a href="https://github.com/fuatakgun/eufy_security">Eufy Security</a></b> (🥈16 ·  ⭐ 780 · 📉) - Home Assistant integration to manage Eufy Security.. <code>❗Unlicensed</code>
+- <b><a href="https://github.com/MrBartusek/MeteoalarmCard">Meteoalarm Card</a></b> (🥈16 ·  ⭐ 120 · 📉) - Meteoalarm, Mto-France and DWD severe weather warnings card.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/CJNE/ha-sunspec">SunSpec</a></b> (🥈13 ·  ⭐ 57 · 📉) - Home Assistant customcomponent for SunSpec modbus devices. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="{}">Electrolux Care Integration (Not Official)</a></b> (📉) - Get the status from your Electrolux Care devices. <code>❗Unlicensed</code>
 
