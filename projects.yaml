@@ -26,6 +26,10 @@ categories:
 labels:
 
 projects:
+- name: Treemap Card
+  github_id: omachala/ha-treemap-card
+  description: Visualize entities as a treemap with color gradients, sparklines, and support for sensors, lights, and climate
+  category: plugin
 - name: Formula One Card
   github_id: marcokreeft87/formulaone-card
   description: Present the data of Formula One in a pretty way
