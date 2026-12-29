@@ -5466,3 +5466,7 @@ projects:
   github_id: pkissling/clock-weather-card
   description: Shows todays date/time, along with an iOS inspired weather forecast for the next days with animated icons
   category: plugin
+- name: Dom.ru & Elektronny Gorod Intercom
+  github_id: gentslava/domru-elektronny-gorod
+  description: Smart intercom, cameras, locks, real-time FCM doorbell calls, two-way SIP audio, and archive for Dom.ru and Elektronny Gorod
+  category: integration
